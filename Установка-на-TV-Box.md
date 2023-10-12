@@ -16,3 +16,5 @@ OpenHAB можно установить и на TV Box.
 - VONTAR X3 Amlogic S905X3, RAM 2/4 Gb 
 
   Пример лота на aliexpress: https://aliexpress.ru/item/1005002487665766.html
+
+  В марте-апреле 2022 со скидками выходила в 2500 руб
