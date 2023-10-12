@@ -7,7 +7,7 @@
 Один из русско-язычных ресурсов по OpenHAB 3 (https://ae11.me/openhab). Персональный блог кого-то из пользователей OpenHAB, но не известно, участвует ли он в нашем сообществе телеграм или нет.
 
 ## Настройки интерфейса
-- Семантическая модель (Symantic Model)
+- [Семантическая модель (Symantic Model)](https://github.com/d51x/openhab-docs-russian/wiki/%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C-(Symantic-Model))
 - Страница "Обзор" (Overview Page)
 - Страница "Места" (Places Page)
 - [Пользовательские виджеты (widgets)](https://github.com/d51x/openhab-docs-russian/wiki/%D0%9F%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B5-%D0%B2%D0%B8%D0%B4%D0%B6%D0%B5%D1%82%D1%8B)
