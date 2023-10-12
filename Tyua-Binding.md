@@ -26,6 +26,6 @@
 
 ![image](https://github.com/d51x/openhab-docs-russian/assets/10882718/853e73e5-f8c8-42fe-84b6-6a3603ed4132)
 
-Заполнить все поля - логины, пароли, секретные ключи и т.д.
+Заполнить все поля - логины, пароли, секретные ключи и т.д. Как получить необходимые данные описано [здесь](https://github.com/d51x/openhab-docs-russian/wiki/%D0%9A%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-Access-ID-%D0%B8-Secret-%D0%BE%D1%82-Tuya-Cloud-Account)
 
 После чего все устройства, подключенные в приложении Tuya/SmartLife, автоматически появятся в Things Discovery.
