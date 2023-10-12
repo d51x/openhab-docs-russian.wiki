@@ -11,10 +11,10 @@
 ## Правила/Автоматизации (Rules & Scripts)
 
 ## Биндинги (Bindings) (Интеграции) 
-- YandexStation
-- YandexAlice
-- Pandora Car Alarm System
-- TapoCamera
+- [YandexStation](https://github.com/d51x/openhab-docs-russian/wiki/YandexStation)
+- [YandexAlice](https://github.com/d51x/openhab-docs-russian/wiki/YandexAlice)
+- [Pandora Car Alarm System](https://github.com/d51x/openhab-docs-russian/wiki/Pandora-Car-Alarm-System)
+- [TapoCamera](https://github.com/d51x/openhab-docs-russian/wiki/TapoCamera)
 
 ## Примеры использования
 - [RF433 кнопки по Mqtt](https://github.com/d51x/openhab-docs-russian/wiki/RF433-%D0%BA%D0%BD%D0%BE%D0%BF%D0%BA%D0%B8-%D0%BF%D0%BE-Mqtt)
