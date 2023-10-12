@@ -26,4 +26,4 @@ OpenHAB можно установить и на TV Box.
   Обсуждение на официальном форуме [armbian](https://forum.armbian.com/topic/26978-csc-armbian-for-rk3318rk3328-tv-box-boards/)
 
 
-**PS Для процессоров Amlogiс образ armbian надо брать здесь https://github.com/ophub/amlogic-s9xxx-armbian**
+**PS Для процессоров Amlogiс образ armbian надо брать здесь https://github.com/ophub/amlogic-s9xxx-armbian**, но заявлено, что поддерживаются и другие процессоры RK**** и H6
