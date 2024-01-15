@@ -89,7 +89,7 @@ function processThing(uid) {
 Вставляем скрипт
 
 ```javascript
-rules.runRule('reset_linked_items', {'uid': event.thingUID});
+rules.runRule('reset_linked_items', {'thingID': event.thingUID});
 ```
 где reset_linked_items - это название первого скрипта
 
@@ -129,9 +129,53 @@ https://community.openhab.org/t/thing-status-reporting-4-0-0-0-4-9-9-9/143180
 
 Получим правило с триггером. Триггер будет срабатывать, когда у любого thing будет изменяться статус.
 
-!!! У темплейта есть ограничения, см. на странице темплейта (https://community.openhab.org/t/thing-status-reporting-4-0-0-0-4-9-9-9/143180)
+**!!! У темплейта есть ограничения, см. на странице темплейта **(https://community.openhab.org/t/thing-status-reporting-4-0-0-0-4-9-9-9/143180)
 
+**!!! Темплейт требует установки бибилиотеки **`openhab_rules_tools`
 
+Установка производится из папки `$OH_CONF/automation/js`, npm уже должен быть установлен 
+
+`npm install openhab_rules_tools`
+
+Для данного способо код первоначального скрипта немного другой
+
+```javascript
+var thingUid = ctx['thingID'];
+if (ctx['oldStatus'] === "ONLINE" && ctx['newStatus'] === "OFFLINE") {
+  processThing(thingUid);
+}
+
+function processThing(uid) {
+  var resetTag = 'undef';
+  var noResetTag = 'noreset';
+  var updateType = 'reset'; // reset, noreset
+
+  var linkRegistry = osgi.getService('org.openhab.core.thing.link.ItemChannelLinkRegistry');
+  var thingRegistry2 = osgi.getService('org.openhab.core.thing.ThingRegistry');
+  var ThingUID = Java.type('org.openhab.core.thing.ThingUID');
+  var thingUid = new ThingUID(uid);
+  var rawThing = thingRegistry2.get(thingUid);
+  var channelList = utils.javaListToJsArray(rawThing.getChannels());
+  channelList.forEach(channel=>{
+    var linkedItems = utils.javaSetToJsArray(linkRegistry.getLinkedItems(channel.getUID()));
+    linkedItems.forEach(item => {
+      // console.info("  linked item type:", item.type);
+      var tags = utils.javaSetToJsArray(item.tags);
+      if (updateType === 'reset') {
+        if (tags.includes(resetTag)) {
+          items.getItem(item.name).postUpdate(undefined);
+          console.info("send UNDEF to", item.name);
+        }
+      } else if (updateType === 'noreset') {
+        if (!tags.includes(noResetTag)) {
+          items.getItem(item.name).postUpdate(undefined);
+          console.info("send UNDEF to", item.name);
+        }
+      }
+    })  
+  })
+}
+```
 
 
 
