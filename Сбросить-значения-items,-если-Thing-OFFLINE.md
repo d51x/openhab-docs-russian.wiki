@@ -94,3 +94,44 @@ rules.runRule('reset_linked_items', {'uid': event.thingUID});
 где reset_linked_items - это название первого скрипта
 
 
+## Отслеживаем все Things
+
+Идем дальше, и чтобы для каждого thing не делать правило, будем использовать Rule Template - Thing Status Reporting
+
+В маркtnt таких темплейта 2. Т.к. заметка относится к openHAB 4.x, то нам надо устанавливать темплейт для 4-ой версии.
+
+Версия темплейта для openHAB 3.x - /addons/marketplace:128901 (Thing Status Reporting [3.2.0;3.4.9])
+
+![image](https://github.com/d51x/openhab-docs-russian/assets/10882718/3392c1c3-3121-4391-aa13-561aafe1a500)
+
+**Ее не ставим!**
+
+***
+
+Версия темплейта для openHAB 4.x - /addons/marketplace:143180 (Thing Status Reporting [4.0.0.0;4.9.9.9])
+https://community.openhab.org/t/thing-status-reporting-4-0-0-0-4-9-9-9/143180
+
+![image](https://github.com/d51x/openhab-docs-russian/assets/10882718/bb1369b7-ddde-480b-a902-ecd51d3bf9c0)
+
+**Ее ставим!**
+
+***
+
+Создадим правило и выберем темплейт
+
+![image](https://github.com/d51x/openhab-docs-russian/assets/10882718/0433e9a3-34d5-4565-b3ff-2119040c34cb)
+
+В настройках темплейта выберем скрипт для запуска.
+
+Скрипт для запуска - это самый первый скрипт из данной заметки.
+
+![image](https://github.com/d51x/openhab-docs-russian/assets/10882718/f925064d-a04e-44bb-865f-af6e034da359)
+
+Получим правило с триггером. Триггер будет срабатывать, когда у любого thing будет изменяться статус.
+
+!!! У темплейта есть ограничения, см. на странице темплейта (https://community.openhab.org/t/thing-status-reporting-4-0-0-0-4-9-9-9/143180)
+
+
+
+
+
