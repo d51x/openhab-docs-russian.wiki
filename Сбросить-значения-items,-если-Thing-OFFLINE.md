@@ -56,12 +56,10 @@ function processThing(uid) {
       if (updateType === 'reset') {
         if (tags.includes(resetTag)) {
           items.getItem(item.name).postUpdate(undefined);
-          console.info("send UNDEF to", item.name);
         }
       } else if (updateType === 'noreset') {
         if (!tags.includes(noResetTag)) {
           items.getItem(item.name).postUpdate(undefined);
-          console.info("send UNDEF to", item.name);
         }
       }
     })  
