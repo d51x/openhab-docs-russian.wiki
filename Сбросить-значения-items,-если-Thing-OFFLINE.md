@@ -32,7 +32,7 @@
 Можно создать универсальный скрипт, который на вход примет `thingUid` (mqtt:topic:b59315f1c3:8f2379fd47), а далее для всех прилинкованных items к каналам thing проставит состояние `UNDEF`, если thing перешел в `OFFLINE`.
 
 ```javascript
-var thingUid = ctx['uid'].toString();
+var thingUid = ctx['thingID'];
 
 if (things.getThing(thingUid).status=== "OFFLINE") {
   processThing(thingUid);
