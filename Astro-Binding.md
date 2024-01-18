@@ -53,3 +53,11 @@
 Но если задать параметры `Earliest` и `Latest` и включить переключатель `Force Event`, то событие сработает в 6:00.
 
 `astro:sun:local:civilDawn#start earliest=6:00, latest=20:00, forceEvent=true`  
+
+!!! Каналы `astro:sun:local:civilDusk#start` или `astro:sun:local:civilDusk#end` являются каналами данных с типом `DateTime`.
+
+В правилах лучше использовать канал типа `Trigger` - `astro:sun:local:civilDusk#event` и для определения события старта, и для определения события окончания.
+
+В поле `event` нужно указать необходимое значение `START` или `END`, которое необходимо отслеживать.
+
+![image](https://github.com/d51x/openhab-docs-russian/assets/10882718/00a87ac0-9205-4688-b6ef-ac5e3f04a002)
